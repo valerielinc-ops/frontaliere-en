@@ -175,7 +175,7 @@ Source for cross-border insurance: https://www.bag.admin.ch/dam/en/sd-web/eW3bxV
 - **Partner Services** — `/en/partner-services` — Verified accountants, insurance brokers, real estate
 - **Contact** — `/en/contact-us` — Contact the Frontaliere Ticino team
 - **Feedback** — `/en/support` — Report issues, suggest features, or give feedback
-- **4,446 — canonical Italian-language article detail URLs in the Frontaliere section; hub excluded; counted on 2026-12-07** — `/en/cross-border-articles` — In-depth articles on taxation, permits, daily life
+- **4,446 — canonical Italian-language article detail URLs in the Frontaliere section; hub excluded; counted on 2026-12-08** — `/en/cross-border-articles` — In-depth articles on taxation, permits, daily life
 
 ---
 
@@ -236,16 +236,16 @@ Sources include the following authorities and data providers; individual pages i
 
 ## Page Index (Auto-Generated Summary)
 
-- **Index Generated**: 2026-12-07
-- **Pages in this language**: 42414
+- **Index Generated**: 2026-12-08
+- **Pages in this language**: 42336
 - **Tax & Salary Calculators**: 41 pages
 - **Service Comparators**: 9 pages
 - **Tax & Pension**: 13 pages
 - **Practical Guides**: 13 pages
 - **Life in Ticino**: 334 pages
 - **Statistics**: 10 pages
-- **Job Board**: 25608 pages
+- **Job Board**: 25529 pages
 - **Blog pages, hubs and archives**: 4462 pages
 - **Glossary**: 42 pages
-- **Other Pages**: 11882 pages
+- **Other Pages**: 11883 pages
 - **Full URL index**: [/llms-index.txt](https://frontaliereticino.ch/llms-index.txt)
