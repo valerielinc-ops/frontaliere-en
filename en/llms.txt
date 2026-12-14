@@ -237,7 +237,7 @@ Sources include the following authorities and data providers; individual pages i
 ## Page Index (Auto-Generated Summary)
 
 - **Index Generated**: 2026-12-14
-- **Pages in this language**: 42598
+- **Pages in this language**: 42597
 - **Tax & Salary Calculators**: 41 pages
 - **Service Comparators**: 9 pages
 - **Tax & Pension**: 13 pages
@@ -247,5 +247,5 @@ Sources include the following authorities and data providers; individual pages i
 - **Job Board**: 25991 pages
 - **Blog pages, hubs and archives**: 4464 pages
 - **Glossary**: 42 pages
-- **Other Pages**: 11681 pages
+- **Other Pages**: 11680 pages
 - **Full URL index**: [/llms-index.txt](https://frontaliereticino.ch/llms-index.txt)
