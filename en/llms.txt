@@ -237,15 +237,15 @@ Sources include the following authorities and data providers; individual pages i
 ## Page Index (Auto-Generated Summary)
 
 - **Index Generated**: 2026-12-26
-- **Pages in this language**: 53254
+- **Pages in this language**: 53110
 - **Tax & Salary Calculators**: 39 pages
 - **Service Comparators**: 9 pages
 - **Tax & Pension**: 14 pages
 - **Practical Guides**: 14 pages
 - **Life in Ticino**: 334 pages
 - **Statistics**: 10 pages
-- **Job Board**: 37508 pages
+- **Job Board**: 37365 pages
 - **Blog pages, hubs and archives**: 4464 pages
 - **Glossary**: 42 pages
-- **Other Pages**: 10820 pages
+- **Other Pages**: 10819 pages
 - **Full URL index**: [/llms-index.txt](https://frontaliereticino.ch/llms-index.txt)
