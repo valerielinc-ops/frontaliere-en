@@ -593,7 +593,7 @@ This document and the Frontaliere Ticino application are for informational purpo
 - **Consulting** — [/en/consulting/](https://frontaliereticino.ch/en/consulting/) — Professional fiscal consulting
 - **Contact** — [/en/contact-us/](https://frontaliereticino.ch/en/contact-us/) — Contact the Frontaliere Ticino team
 - **Feedback** — [/en/support/](https://frontaliereticino.ch/en/support/) — Report issues, suggest features, or give feedback
-- **4,448 — canonical Italian-language article detail URLs in the Frontaliere section; hub excluded; counted on 2026-12-25** — [/en/cross-border-articles/](https://frontaliereticino.ch/en/cross-border-articles/) — In-depth articles on taxation, permits, daily life
+- **4,448 — canonical Italian-language article detail URLs in the Frontaliere section; hub excluded; counted on 2026-12-26** — [/en/cross-border-articles/](https://frontaliereticino.ch/en/cross-border-articles/) — In-depth articles on taxation, permits, daily life
 
 ---
 
