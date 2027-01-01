@@ -155,14 +155,14 @@ Canton Ticino uses these tax tables, based on the personal situation:
 
 Rates of the official tariff for workers without children, on the gross annual salary paid in 12 equal instalments. Columns A, B and C are the ordinary tables; R, S and T are the tables for new cross-border workers under the agreement and already include the 80% limit: do not reduce them again.
 
-| Gross annual CHF (2026) | A0 | B0 | C0 | R0 | S0 | T0 |
+| Gross annual CHF (2027) | A0 | B0 | C0 | R0 | S0 | T0 |
 |---|---|---|---|---|---|---|
-| 50,000 | 6.80% | 2.60% | 5.90% | 5.40% | 2.00% | 4.70% |
-| 60,000 | 8.40% | 3.70% | 7.90% | 6.70% | 2.90% | 6.30% |
-| 80,000 | 11.20% | 6.20% | 11.00% | 8.90% | 4.90% | 8.80% |
-| 100,000 | 13.10% | 8.60% | 12.60% | 10.40% | 6.80% | 10.00% |
-| 120,000 | 14.90% | 10.60% | 14.00% | 11.90% | 8.40% | 11.20% |
-| 150,000 | 17.10% | 13.30% | 16.00% | 13.60% | 10.60% | 12.80% |
+| 50,000 | 6.90% | 2.60% | 6.00% | 5.50% | 2.00% | 4.80% |
+| 60,000 | 8.50% | 3.70% | 8.00% | 6.80% | 2.90% | 6.40% |
+| 80,000 | 11.30% | 6.20% | 11.10% | 9.00% | 4.90% | 8.80% |
+| 100,000 | 13.20% | 8.60% | 12.70% | 10.50% | 6.80% | 10.10% |
+| 120,000 | 15.00% | 10.70% | 14.10% | 12.00% | 8.50% | 11.20% |
+| 150,000 | 17.20% | 13.30% | 16.10% | 13.70% | 10.60% | 12.80% |
 
 (Source: Swiss Federal Tax Administration, Canton Ticino tariff file, the same data the salary calculator uses. With children, use tables B, C or H, or S, T or U, with the number of children: [/en/calculate-salary/](https://frontaliereticino.ch/en/calculate-salary/))
 
@@ -593,7 +593,7 @@ This document and the Frontaliere Ticino application are for informational purpo
 - **Consulting** — [/en/consulting/](https://frontaliereticino.ch/en/consulting/) — Professional fiscal consulting
 - **Contact** — [/en/contact-us/](https://frontaliereticino.ch/en/contact-us/) — Contact the Frontaliere Ticino team
 - **Feedback** — [/en/support/](https://frontaliereticino.ch/en/support/) — Report issues, suggest features, or give feedback
-- **4,489 — canonical Italian-language article detail URLs in the Frontaliere section; hub excluded; counted on 2026-12-31** — [/en/cross-border-articles/](https://frontaliereticino.ch/en/cross-border-articles/) — In-depth articles on taxation, permits, daily life
+- **4,489 — canonical Italian-language article detail URLs in the Frontaliere section; hub excluded; counted on 2027-01-01** — [/en/cross-border-articles/](https://frontaliereticino.ch/en/cross-border-articles/) — In-depth articles on taxation, permits, daily life
 
 ---
 
