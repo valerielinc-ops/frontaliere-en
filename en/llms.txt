@@ -237,14 +237,14 @@ Sources include the following authorities and data providers; individual pages i
 ## Page Index (Auto-Generated Summary)
 
 - **Index Generated**: 2027-01-01
-- **Pages in this language**: 79254
+- **Pages in this language**: 79252
 - **Tax & Salary Calculators**: 39 pages
 - **Service Comparators**: 9 pages
 - **Tax & Pension**: 14 pages
 - **Practical Guides**: 14 pages
 - **Life in Ticino**: 334 pages
 - **Statistics**: 10 pages
-- **Job Board**: 40744 pages
+- **Job Board**: 40742 pages
 - **Blog pages, hubs and archives**: 4505 pages
 - **Glossary**: 42 pages
 - **Other Pages**: 33543 pages
